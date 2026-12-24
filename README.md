@@ -1,4 +1,4 @@
-# Palanimuthu T — Data Analyst | Sports Analytics
+# Palanimuthu T — Data Analyst
 
 Personal portfolio showcasing my work in **Data Analytics and Sports Analytics**.
 
