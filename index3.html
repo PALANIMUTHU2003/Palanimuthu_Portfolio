@@ -1,86 +1,510 @@
 <!DOCTYPE html>
-<html lang="en">
+<html class="no-js" lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Palanimuthu T | Data Analyst - SQL, Python, Power BI</title>
-  <meta name="description" content="Palanimuthu T - Data Analyst specializing in SQL, Python, Excel, Power BI and Sports Analytics. Building ETL pipelines, KPI dashboards and data-driven insights.">
-  <meta name="author" content="Palanimuthu T">
-  <meta property="og:title" content="Palanimuthu T | Data Analyst">
-  <meta property="og:description" content="SQL, Python, Power BI dashboards for business and sports analytics.">
-  <meta property="og:type" content="website">
-  <meta name="theme-color" content="#342EAD">
-  <link rel="icon" href="assets/img/icon/Quote.svg" type="image/svg+xml">
-  <link rel="canonical" href="https://palanimuthu2003.github.io/">
+  <meta name="author" content="PALANIMUTHU T">
+  <meta name="description" content="PALANIMUTHU T — Data Analyst portfolio featuring SQL, Python, Power BI, Azure Cosmos DB MIS reporting, ETL pipelines, and Excel case studies.">
+  <link rel="icon" href="assets/img/icon/Quote.svg">
+  <title>Palanimuthu T | Data Analyst</title>
 
-  <link rel="preload" href="assets/css/style.css" as="style">
-  <link rel="preload" href="assets/css/plugins/bootstrap.min.css" as="style">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="assets/css/plugins/bootstrap.min.css">
   <link rel="stylesheet" href="assets/css/plugins/fontawesome.min.css">
+  <link rel="stylesheet" href="assets/css/plugins/odometer-theme-default.css">
+  <link rel="stylesheet" href="assets/css/plugins/select2.min.css">
+  <link rel="stylesheet" href="assets/css/plugins/animate.css">
   <link rel="stylesheet" href="assets/css/style.css">
 
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Palanimuthu T","jobTitle":"Data Analyst","url":"https://www.linkedin.com/in/palanimuthu2003/","knowsAbout":["SQL","Python","Power BI","Excel","Sports Analytics"]}
-  </script>
-
   <style>
-    .sample-modal{display:none;position:fixed;z-index:9999;left:0;top:0;width:100%;height:100%;overflow:auto;background-color:rgba(0,0,0,.85);backdrop-filter:blur(5px)}
-    .sample-modal-content{position:relative;margin:auto;top:50%;transform:translateY(-50%);padding:0;width:90%;max-width:800px;text-align:center}
-    .sample-modal-content img{width:100%;max-height:75vh;object-fit:contain;border-radius:8px;box-shadow:0 4px 20px rgba(0,0,0,.5)}
-    .sample-close{position:absolute;top:20px;right:30px;color:#fff;font-size:18px;font-weight:700;cursor:pointer;background:#ff6d5a;padding:8px 16px;border-radius:20px;transition:.3s;border:0}
-    .sample-close:hover{background:#e05340}
-    .sample-prev,.sample-next{cursor:pointer;position:absolute;top:50%;padding:14px 20px;margin-top:-22px;color:#fff;font-weight:700;font-size:18px;transition:.3s ease;border-radius:50px;user-select:none;background-color:rgba(255,109,90,.8);text-decoration:none!important;border:0}
-    .sample-prev{left:-60px}.sample-next{right:-60px}
-    .sample-prev:hover,.sample-next:hover{background-color:rgba(255,109,90,1)}
-    .image-counter{color:#f2f2f2;font-size:14px;padding:10px 0}
-    .cs_slider_wrapper{overflow:hidden;width:100%;position:relative;padding:10px 0}
-    .cs_slider_track{display:flex;width:max-content;animation:cs_marquee_scroll 22s linear infinite;gap:30px}
-    .cs_slider_item{width:140px;flex-shrink:0}
-    .cs_logo_circle{width:85px;height:85px;border-radius:12px;display:flex;align-items:center;justify-content:center;margin:0 auto 8px auto;box-shadow:0 4px 10px rgba(0,0,0,.05);overflow:hidden;padding:15px;background:#fff}
-    .cs_logo_circle img{max-width:100%;max-height:100%;object-fit:contain}
-    .cs_logo_label{font-size:13px;font-weight:500;color:#333}
-    @keyframes cs_marquee_scroll{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-    .cs_slider_wrapper:hover .cs_slider_track{animation-play-state:paused}
-    @media only screen and (max-width:768px){.sample-prev{left:10px}.sample-next{right:10px}.sample-close{top:10px;right:10px}}
-    @media (prefers-reduced-motion:reduce){.cs_slider_track{animation:none}}
+    :root {
+      --da-bg: #f7f8fc;
+      --da-surface: #ffffff;
+      --da-ink: #0f172a;
+      --da-body: #334155;
+      --da-muted: #64748b;
+      --da-indigo: #342ead;
+      --da-accent: #ff6d5a;
+      --da-accent-dark: #e05340;
+      --da-border: rgba(15, 23, 42, 0.09);
+      --da-font-display: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+      --da-font-body: 'Inter', system-ui, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body.da_body {
+      font-family: var(--da-font-body);
+      color: var(--da-body);
+      background: var(--da-bg);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      line-height: 1.65;
+    }
+
+    h1, h2, h3, h4, .da_brand, .da_project_title {
+      font-family: var(--da-font-display);
+      color: var(--da-ink);
+      letter-spacing: -0.025em;
+    }
+
+    /* Sticky Editorial Header */
+    .da_nav {
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--da-border);
+    }
+    .da_nav_inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 20px;
+    }
+    .da_brand {
+      font-weight: 800;
+      font-size: 19px;
+      text-decoration: none;
+    }
+    .da_brand span { color: var(--da-accent); }
+    .da_nav_links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .da_nav_links a {
+      font-family: var(--da-font-display);
+      color: var(--da-ink);
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+    .da_nav_links a:hover { color: var(--da-indigo); }
+
+    /* Hero Typography */
+    .da_hero {
+      padding: 76px 0 64px;
+      background:
+        radial-gradient(circle at 85% 15%, rgba(52, 46, 173, 0.08), transparent 45%),
+        radial-gradient(circle at 12% 80%, rgba(255, 109, 90, 0.08), transparent 40%),
+        var(--da-bg);
+    }
+    .da_eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--da-indigo);
+      background: rgba(52, 46, 173, 0.08);
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    .da_hero_h1 {
+      font-size: clamp(2.5rem, 5.2vw, 4.25rem);
+      font-weight: 800;
+      line-height: 1.05;
+      margin: 0 0 12px;
+    }
+    .da_hero_role {
+      font-size: clamp(1.15rem, 2vw, 1.5rem);
+      font-weight: 600;
+      color: var(--da-body);
+      margin: 0 0 18px;
+      letter-spacing: -0.015em;
+    }
+    .da_hero_role strong { color: var(--da-accent-dark); font-weight: 700; }
+    .da_hero_lead {
+      font-size: 1.0625rem;
+      line-height: 1.72;
+      color: var(--da-body);
+      max-width: 62ch;
+      margin: 0 0 28px;
+    }
+
+    /* #5 Sharp Brutalist / Analytics Strip Action Row */
+    .da_actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .ui5-5-top {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .ui5-5-talk {
+      height: 36px;
+      padding: 0 12px;
+      border-radius: 6px;
+      background: #ffffff;
+      border: 1px solid var(--da-indigo);
+      color: var(--da-indigo);
+      font-family: var(--da-font-display);
+      font-weight: 700;
+      font-size: 0.88rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+    .ui5-5-talk:hover,
+    .ui5-5-talk:focus-visible {
+      background: var(--da-indigo);
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+    .ui5-5-icons {
+      display: inline-flex;
+      gap: 6px;
+    }
+    .ui5-5-icons a {
+      width: 36px;
+      height: 36px;
+      border-radius: 6px;
+      background: #ffffff;
+      border: 1px solid rgba(15, 23, 42, 0.14);
+      color: var(--da-ink);
+      display: grid;
+      place-items: center;
+      text-decoration: none;
+      transition: border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+    .ui5-5-icons a:hover,
+    .ui5-5-icons a:focus-visible {
+      border-color: var(--da-indigo);
+      color: var(--da-indigo);
+      transform: translateY(-1px);
+    }
+    .ui5-5-btns {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .da_actions .ui5-5-primary,
+    .da_actions .ui5-5-secondary {
+      height: 50px;
+      padding: 0 26px;
+      border-radius: 8px;
+      font-family: var(--da-font-display);
+      font-size: 0.98rem;
+      font-weight: 700;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none !important;
+      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .da_actions .ui5-5-primary {
+      background: var(--da-accent) !important;
+      background-image: none !important;
+      color: #ffffff !important;
+      border: 1px solid transparent !important;
+      box-shadow: 0 8px 20px -8px rgba(255, 109, 90, 0.55) !important;
+    }
+    .da_actions .ui5-5-primary:hover,
+    .da_actions .ui5-5-primary:focus-visible {
+      background: var(--da-accent-dark) !important;
+      color: #ffffff !important;
+      transform: translateY(-2px);
+    }
+    .da_actions .ui5-5-secondary {
+      background: #ffffff !important;
+      background-image: none !important;
+      color: var(--da-ink) !important;
+      border: 1px solid rgba(15, 23, 42, 0.18) !important;
+    }
+    .da_actions .ui5-5-secondary:hover,
+    .da_actions .ui5-5-secondary:focus-visible {
+      border-color: var(--da-indigo) !important;
+      color: var(--da-indigo) !important;
+      transform: translateY(-2px);
+    }
+    .da_actions .ui5-5-primary::before,
+    .da_actions .ui5-5-primary::after,
+    .da_actions .ui5-5-secondary::before,
+    .da_actions .ui5-5-secondary::after {
+      content: none !important;
+      display: none !important;
+    }
+
+    /* Section Headers */
+    .da_section { padding: 84px 0; }
+    .da_section_label {
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--da-indigo);
+      margin-bottom: 8px;
+    }
+    .da_section_title {
+      font-size: clamp(1.5rem, 2.4vw, 2rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin: 0;
+    }
+
+    /* Pipeline Steps */
+    .da_pipeline {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 24px;
+    }
+    .da_step {
+      background: var(--da-surface);
+      border: 1px solid var(--da-border);
+      border-top: 3px solid rgba(52, 46, 173, 0.14);
+      border-radius: 14px;
+      padding: 18px 20px;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--da-ink);
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .da_step:hover {
+      border-top-color: var(--da-accent);
+      transform: translateY(-2px);
+    }
+    .da_step span {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--da-accent-dark);
+      margin-bottom: 2px;
+    }
+
+    /* Filter Pills */
+    .da_filters {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      background: var(--da-surface);
+      padding: 6px;
+      border-radius: 14px;
+      border: 1px solid var(--da-border);
+    }
+    .da_filter_btn {
+      border: 0;
+      background: transparent;
+      color: var(--da-body);
+      border-radius: 10px;
+      padding: 8px 14px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .da_filter_btn.active,
+    .da_filter_btn:hover {
+      background: var(--da-ink);
+      color: #fff;
+    }
+
+    /* Case Study Cards */
+    .da_card {
+      background: var(--da-surface);
+      border: 1px solid var(--da-border);
+      border-radius: 20px;
+      padding: 36px;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+    .da_card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(90deg, var(--da-indigo), var(--da-accent));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .da_card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(52, 46, 173, 0.22);
+      box-shadow: 0 22px 44px -16px rgba(15, 23, 42, 0.12);
+    }
+    .da_card:hover::before { transform: scaleX(1); }
+    .da_card_meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .da_tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--da-accent-dark);
+      background: rgba(255, 109, 90, 0.12);
+      padding: 5px 10px;
+      border-radius: 8px;
+    }
+    .da_metric {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--da-indigo);
+    }
+    .da_project_title {
+      font-size: 1.32rem;
+      font-weight: 700;
+      margin: 0 0 16px;
+      line-height: 1.3;
+    }
+    .da_card_summary {
+      font-size: 0.98rem;
+      line-height: 1.65;
+      color: var(--da-body);
+      margin: 0 0 28px;
+      flex-grow: 1;
+    }
+    .da_card_foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 18px;
+      border-top: 1px solid var(--da-border);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--da-muted);
+    }
+    .da_card_foot a {
+      display: inline-block;
+      color: var(--da-indigo);
+      text-decoration: none;
+      transition: transform 0.25s ease, color 0.25s ease;
+    }
+    .da_card_foot a:hover { color: var(--da-accent-dark); }
+    .da_card:hover .da_card_foot a { transform: translateX(4px); }
+    .da_foot_stack {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--da-muted);
+    }
+
+    /* Calm scroll-reveal */
+    .project-item {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .project-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Stack Matrix */
+    .da_stack_card {
+      background: var(--da-surface);
+      border: 1px solid var(--da-border);
+      border-radius: 18px;
+      padding: 24px;
+      height: 100%;
+    }
+    .da_stack_card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin: 0 0 8px;
+    }
+    .da_stack_card p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--da-body);
+      line-height: 1.65;
+    }
+
+    /* Footer */
+    .da_footer {
+      border-top: 1px solid var(--da-border);
+      padding: 28px 0;
+      background: var(--da-surface);
+      font-size: 0.875rem;
+      color: var(--da-muted);
+    }
+
+    @media (max-width: 991px) {
+      .da_pipeline { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 767px) {
+      .da_nav_links { display: none; }
+      .da_pipeline { grid-template-columns: 1fr; }
+      .da_section { padding: 60px 0; }
+    }
   </style>
 </head>
 
-<body>
-  <div class="cs_preloader cs_center"><div class="cs_preloader_in"></div></div>
+<body class="da_body">
+  <div class="cs_preloader cs_center">
+    <div class="cs_preloader_in"></div>
+  </div>
 
   <main>
-    <section class="cs_hero cs_style_2 cs_filled_bg" data-src="assets/img/bg/hero_bg_2.svg">
+    <!-- Hero -->
+    <section class="da_hero">
       <div class="container">
-        <div class="row align-items-center">
-          <div class="col-lg-6">
-            <div class="cs_hero_info cs_pr_20">
-              <p class="cs_hero_meta cs_font_48 cs_white_blue_text_2 cs_semi_bold cs_primary_font mb-0">Hi! I'm</p>
-              <h1 class="cs_hero_title cs_font_92 cs_black wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay="0.2s">
-                <span class="cs_gradient_text">Palanimuthu T</span>
-              </h1>
-              <h2 class="cs_hero_subtitle cs_font_36 cs_semi_bold cs_primary_font cs_white_blue_text_2">
-                Data <span class="cs_accent_color_2">Analyst</span> | Sports <span class="cs_accent_color_2">Analytics</span>
-              </h2>
-              <p class="cs_hero_text" style="text-align:justify;">
-                I build data-driven solutions using SQL, Python, Excel, and Power BI to transform raw data into clear insights and interactive dashboards. My work spans business and sports analytics, with focus on data cleaning, ETL, KPI reporting, and visualization.
-              </p>
-              <div class="cs_social_btns d-flex" role="navigation" aria-label="Social links">
-                <a class="cs_accent_color_2" href="https://www.linkedin.com/in/palanimuthu2003/" target="_blank" rel="noopener" aria-label="LinkedIn">
-                  <svg width="24" height="22" viewBox="0 0 24 22" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M15.7367 7.3158C17.4117 7.3158 19.0182 7.98121 20.2026 9.16565C21.3871 10.3501 22.0525 11.9565 22.0525 13.6316V21H17.842V13.6316C17.842 13.0732 17.6201 12.5378 17.2253 12.1429C16.8305 11.7481 16.295 11.5263 15.7367 11.5263C15.1783 11.5263 14.6429 11.7481 14.248 12.1429C13.8532 12.5378 13.6314 13.0732 13.6314 13.6316V21H9.4209V13.6316C9.4209 11.9565 10.0863 10.3501 11.2708 9.16565C12.4552 7.98121 14.0616 7.3158 15.7367 7.3158Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.21053 8.36841H1V21H5.21053V8.36841Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.10526 5.21053C4.26797 5.21053 5.21053 4.26797 5.21053 3.10526C5.21053 1.94256 4.26797 1 3.10526 1C1.94256 1 1 1.94256 1 3.10526C1 4.26797 1.94256 5.21053 3.10526 5.21053Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </a>
-                <a class="cs_accent_color_2" href="mailto:tpalanimuthu2003@gmail.com" aria-label="Email">
-                  <svg width="22" height="18" viewBox="0 0 22 18" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 1H19C20.1 1 21 1.9 21 3V15C21 16.1 20.1 17 19 17H3C1.9 17 1 16.1 1 15V3C1 1.9 1.9 1 3 1Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 3L11 10L1 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                </a>
-                <a class="cs_accent_color_2" href="https://github.com/PALANIMUTHU2003" target="_blank" rel="noopener" aria-label="GitHub">
-                  <svg width="26" height="26" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.166 6.839 9.489.5.092.682-.217.682-.483 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.831.092-.646.35-1.086.636-1.336-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.137 20.164 22 16.418 22 12c0-5.523-4.477-10-10-10z" fill="currentColor"/></svg>
-                </a>
+        <div class="row align-items-center g-5">
+          <div class="col-lg-9">
+            <br>
+            <br>
+            <h1 class="da_hero_h1">PALANIMUTHU T</h1>
+            <p class="da_hero_role"><strong>Data Analyst</strong> - Where software rigor meets analytics: pipelines you can audit, BI you can trust.</p>
+            <p class="da_hero_lead">
+              I turn raw operational, market, and event datasets into validated warehouses and executive dashboards.
+              My work spans automated API ingestion, SQL star schemas, Excel margin diagnostics, and Azure Cosmos DB
+              MIS reporting.
+            </p>
+
+            <div class="da_actions">
+              <div class="ui5-5-top">
+                <a class="ui5-5-talk" href="contact.html">Let's Talk →</a>
+                <div class="ui5-5-icons" aria-label="Social links">
+                  <a href="https://www.linkedin.com/in/palanimuthu2003/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                  </a>
+                  <a href="https://github.com/PALANIMUTHU2003" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                  </a>
+                  <a href="mailto:tpalanimuthu2003@gmail.com" aria-label="Email">
+                    <i class="fa-regular fa-envelope"></i>
+                  </a>
+                </div>
               </div>
-              <div class="cs_btns">
-                <a href="assets/Palanimuthu-T-Data-Analyst.pdf" class="cs_btn cs_style_1" download><span>Download CV</span></a>
-                <a class="cs_font_24 cs_accent_color_2 cs_accent_color_2_hover cs_text_btn cs_type_2 cs_semi_bold" href="contact.html">Let's Talk</a>
+              <div class="ui5-5-btns">
+                <a class="ui5-5-primary" href="#projects">Explore Case Studies</a>
+                <a class="ui5-5-secondary" href="assets/Palanimuthu_Resume.pdf" download>Download CV</a>
               </div>
             </div>
           </div>
@@ -88,154 +512,225 @@
       </div>
     </section>
 
-    <section class="position-relative" aria-label="About Me">
-      <div class="position-absolute cs_about_shape_3"><img src="assets/img/about_shape_2.svg" alt="" loading="lazy"></div>
-      <div class="cs_height_150 cs_height_lg_80"></div>
+    <!-- About -->
+    <section id="about" class="da_section">
       <div class="container">
-        <div class="row">
-          <div class="col-lg-6 offset-lg-6">
-            <div class="cs_pr_50">
-              <div class="cs_section_heading cs_style_1">
-                <p class="cs_section_subtitle cs_accent_color_2 cs_font_16 wow fadeInLeft" data-wow-duration="0.8s" data-wow-delay="0.2s"><span>ABOUT ME</span></p>
-                <h2 class="cs_section_title cs_font_38 cs_semi_bold">Turning raw data into <span class="cs_accent_color">useful insights</span></h2>
-              </div>
-              <div class="cs_height_40 cs_height_lg_30"></div>
-              <p class="m-0" style="text-align:justify;">
-                I'm a Data Analyst focused on SQL, Python, Excel, and Power BI to explore data, identify patterns, and communicate insights through clear dashboards. I work across business and sports analytics, from raw data to cleaning, SQL analysis, visualization, and insights.<br><br>
-                <strong>My workflow:</strong> Raw Data → Cleaning and Transformation → SQL Analysis → Visualization → Insights
-              </p>
-              <div class="cs_height_25 cs_height_lg_20"></div>
-              <a class="cs_btn cs_style_1" href="#projects"><span>Explore Projects</span></a>
+        <div class="row g-4">
+          <div class="col-lg-10">
+            <div class="da_section_label">About</div>
+            <h2 class="da_section_title mb-3">Engineering discipline applied to analytical clarity</h2>
+            <p style="font-size:1.08rem; line-height:1.75; max-width:68ch; margin:0;">
+              With a software engineering foundation, I focus on data integrity before chart aesthetics catching
+              schema drift early, documenting KPI definitions, and structuring queries so stakeholders can trust the
+              numbers in every review.
+            </p>
+          </div>
+          <div class="col-12">
+            <div class="da_pipeline" aria-label="End-to-end analytics workflow">
+              <div class="da_step"><span>01</span>Ingest</div>
+              <div class="da_step"><span>02</span>Validate</div>
+              <div class="da_step"><span>03</span>Model</div>
+              <div class="da_step"><span>04</span>Measure</div>
+              <div class="da_step"><span>05</span>Decide</div>
             </div>
           </div>
         </div>
       </div>
-      <div class="cs_height_150 cs_height_lg_80"></div>
     </section>
 
-    <section class="position-relative" id="projects" aria-label="Projects">
-      <div class="cs_height_55 cs_height_lg_80"></div>
+    <!-- Projects -->
+    <section id="projects" class="da_section" style="padding-top:0;">
       <div class="container">
-        <div class="cs_section_heading cs_style_1">
-          <p class="cs_section_subtitle cs_accent_color_2 cs_font_16"><span>PROJECTS</span></p>
-          <h2 class="cs_section_title cs_font_48 cs_semi_bold">Featured Analytics Projects</h2>
+        <div class="mb-5">
+          <div class="da_section_label">Case Studies</div>
+          <div class="d-lg-flex justify-content-between align-items-center gap-3 mt-2">
+            <h2 class="da_section_title mb-3 mb-lg-0">Featured Analytics Work</h2>
+            <div class="da_filters" role="tablist" aria-label="Filter projects">
+              <button class="da_filter_btn active" data-filter="all" type="button">All</button>
+              <button class="da_filter_btn" data-filter="etl" type="button">ETL &amp; SQL</button>
+              <button class="da_filter_btn" data-filter="bi" type="button">BI &amp; Excel</button>
+              <button class="da_filter_btn" data-filter="automation" type="button">Automation</button>
+            </div>
+          </div>
         </div>
-        <div class="cs_height_70 cs_height_lg_30"></div>
-        <div class="row cs_gap_70">
 
-          <div class="col-lg-6">
-            <article class="cs_testimonial cs_style_2 cs_radius_20 cs_white_bg">
-              <div class="cs_testimonial_in"><div class="cs_testimonial_info">
-                <img class="cs_testimonial_quote" src="assets/img/icon/Quote.svg" alt="" loading="lazy">
-                <p class="cs_testimonial_text">Built end-to-end IPL analytics pipeline using Python and Cricsheet JSON. Transformed ball-by-ball data into SQLite, performed SQL analysis, and built Power BI dashboard.</p>
-                <h3 class="cs_author_name cs_font_20 cs_semi_bold">IPL Cricket Analytics</h3>
-                <p class="cs_author_designation cs_font_16">Python · Pandas · SQL · SQLite · ETL · Power BI</p>
-                <a href="https://github.com/PALANIMUTHU2003/ipl-analytics" target="_blank" rel="noopener" class="circle-link" aria-label="View IPL project"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 5l7 7-7 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-              </div></div>
+        <div class="row g-4 g-lg-5">
+          <!-- 1 -->
+          <div class="col-lg-6 project-item" data-category="etl">
+            <article class="da_card">
+              <div class="da_card_meta">
+                <span class="da_tag">ETL · Market</span>
+                <span class="da_metric">5 States</span>
+              </div>
+              <h3 class="da_project_title">Namma Market: Wholesale Price ETL</h3>
+              <p class="da_card_summary">Automated agricultural price pipeline feeding PostgreSQL and a live Streamlit explorer.</p>
+              <div class="da_card_foot">
+                <span class="da_foot_stack">Python · PostgreSQL · Streamlit</span>
+                <a href="https://github.com/PALANIMUTHU2003/south-india-market-price-etl" target="_blank" rel="noopener noreferrer">Case Study →</a>
+              </div>
             </article>
           </div>
 
-          <div class="col-lg-6">
-            <article class="cs_testimonial cs_style_2 cs_radius_20 cs_white_bg">
-              <div class="cs_testimonial_in"><div class="cs_testimonial_info">
-                <img class="cs_testimonial_quote" src="assets/img/icon/Quote.svg" alt="" loading="lazy">
-                <p class="cs_testimonial_text">Hospitality BI dashboard in Power BI analyzing bookings, guest demographics, and cancellations. Custom DAX for ADR, cancellation rate, and executive KPIs.</p>
-                <h3 class="cs_author_name cs_font_20 cs_semi_bold">Hospitality Business Intelligence</h3>
-                <p class="cs_author_designation cs_font_16">Power BI · DAX · Excel · Data Modeling</p>
-                <a href="https://github.com/PALANIMUTHU2003/hospitality-bi" target="_blank" rel="noopener" class="circle-link" aria-label="View Hospitality project"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 5l7 7-7 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-              </div></div>
+          <!-- 2 -->
+          <div class="col-lg-6 project-item" data-category="etl">
+            <article class="da_card">
+              <div class="da_card_meta">
+                <span class="da_tag">ETL · SQL</span>
+                <span class="da_metric">295K+ Balls</span>
+              </div>
+              <h3 class="da_project_title">IPL Cricket Analytics Warehouse</h3>
+              <p class="da_card_summary">19 seasons of ball-by-ball JSON modeled into a SQLite star schema for trend analysis.</p>
+              <div class="da_card_foot">
+                <span class="da_foot_stack">Python · SQLite · SQL</span>
+                <a href="https://github.com/PALANIMUTHU2003/ipl-cricket-analytics-etl" target="_blank" rel="noopener noreferrer">Case Study →</a>
+              </div>
             </article>
           </div>
 
-          <div class="col-lg-6">
-            <article class="cs_testimonial cs_style_2 cs_radius_20 cs_white_bg">
-              <div class="cs_testimonial_in"><div class="cs_testimonial_info">
-                <img class="cs_testimonial_quote" src="assets/img/icon/Quote.svg" alt="" loading="lazy">
-                <p class="cs_testimonial_text">Interactive Excel dashboard with Power Query, Pivot Tables, XLOOKUP and SUMIFS for automated KPI reporting and business performance tracking.</p>
-                <h3 class="cs_author_name cs_font_20 cs_semi_bold">Excel Business Analytics Dashboard</h3>
-                <p class="cs_author_designation cs_font_16">Excel · Power Query · Pivot Tables · KPI Reporting</p>
-                <a href="https://github.com/PALANIMUTHU2003/excel-dashboard" target="_blank" rel="noopener" class="circle-link" aria-label="View Excel project"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 5l7 7-7 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-              </div></div>
+          <!-- 3 -->
+          <div class="col-lg-6 project-item" data-category="bi">
+            <article class="da_card">
+              <div class="da_card_meta">
+                <span class="da_tag">Power BI</span>
+                <span class="da_metric">ADR &amp; Cancellations</span>
+              </div>
+              <h3 class="da_project_title">Hospitality BI Dashboard</h3>
+              <p class="da_card_summary">Tracks hotel booking trends, cancellation drivers, and guest segments with DAX KPIs.</p>
+              <div class="da_card_foot">
+                <span class="da_foot_stack">Power BI · DAX · Excel</span>
+              </div>
             </article>
           </div>
 
-          <div class="col-lg-6">
-            <article class="cs_testimonial cs_style_2 cs_radius_20 cs_white_bg">
-              <div class="cs_testimonial_in"><div class="cs_testimonial_info">
-                <img class="cs_testimonial_quote" src="assets/img/icon/Quote.svg" alt="" loading="lazy">
-                <p class="cs_testimonial_text">Python automation reading Tamil data from Excel, building prompts for Gemini API to generate educational illustrations with auto compression.</p>
-                <h3 class="cs_author_name cs_font_20 cs_semi_bold">Gemini API Automation Engine</h3>
-                <p class="cs_author_designation cs_font_16">Python · Gemini API · Pandas · Prompt Engineering</p>
-                <a href="https://github.com/PALANIMUTHU2003/tamil-word-image-generator" target="_blank" rel="noopener" class="circle-link" aria-label="View Gemini project"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 5l7 7-7 7" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-              </div></div>
+          <!-- 4 -->
+          <div class="col-lg-6 project-item" data-category="bi">
+            <article class="da_card">
+              <div class="da_card_meta">
+                <span class="da_tag">Excel BI</span>
+                <span class="da_metric">4,310 Orders</span>
+              </div>
+              <h3 class="da_project_title">Retail Sales &amp; Margin Case Study</h3>
+              <p class="da_card_summary">Power Query cleanup and 6 PivotTables diagnosing discounts, profit, and returns.</p>
+              <div class="da_card_foot">
+                <span class="da_foot_stack">Excel · Power Query · Pivots</span>
+                <a href="https://github.com/PALANIMUTHU2003/retail-sales-excel-case-study" target="_blank" rel="noopener noreferrer">Case Study →</a>
+              </div>
             </article>
           </div>
 
+          <!-- 5 -->
+          <div class="col-lg-6 project-item" data-category="bi">
+            <article class="da_card">
+              <div class="da_card_meta">
+                <span class="da_tag">Production MIS</span>
+                <span class="da_metric">22 Pages</span>
+              </div>
+              <h3 class="da_project_title">Internal MIS Reporting Suite</h3>
+              <p class="da_card_summary">Power BI reporting sourced from Azure Cosmos DB with overview and drill-down views.</p>
+              <div class="da_card_foot">
+                <span class="da_foot_stack">Power BI · Cosmos DB</span>
+                <span>Internal</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- 6 -->
+          <div class="col-lg-6 project-item" data-category="automation">
+            <article class="da_card">
+              <div class="da_card_meta">
+                <span class="da_tag">Automation</span>
+                <span class="da_metric">Batch Pipeline</span>
+              </div>
+              <h3 class="da_project_title">Tamil Word Image Generator</h3>
+              <p class="da_card_summary">Reads vocabulary sheets via Pandas to generate compressed educational visuals.</p>
+              <div class="da_card_foot">
+                <span class="da_foot_stack">Python · Pandas · Gemini API</span>
+                <a href="https://github.com/PALANIMUTHU2003/tamil-word-image-generator" target="_blank" rel="noopener noreferrer">Case Study →</a>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
-      <div class="cs_height_125 cs_height_lg_55"></div>
     </section>
 
-    <section class="cs_filled_bg" data-src="assets/img/bg/blog_bg_2.png" aria-label="Skills">
-      <div class="cs_height_85 cs_height_lg_75"></div>
+    <!-- Stack -->
+    <section id="skills" class="da_section" style="padding-top:0;">
       <div class="container">
-        <div class="cs_section_heading cs_style_1 text-left">
-          <p class="cs_section_subtitle cs_accent_color_2 cs_font_16"><span>CORE SKILLS</span></p>
-          <h2 class="cs_section_title cs_font_48 cs_semi_bold">Tools and Technologies <span class="cs_accent_color">I Use</span></h2>
-          <p class="cs_section_text">Tools I use to analyze data, build dashboards, and deliver actionable insights</p>
-        </div>
-        <div class="cs_height_70 cs_height_lg_30"></div>
-        <div class="row cs_gap_40">
-          <div class="col-lg-6"><div class="cs_testimonial cs_style_2 cs_radius_20 cs_white_bg"><div class="cs_testimonial_in"><div class="cs_testimonial_info"><h3 class="cs_font_20 cs_semi_bold">Data Analysis</h3><p><strong>SQL · Python · Pandas · NumPy · Statistics</strong></p><p>Clean, transform, and analyze data to answer business questions.</p></div></div></div></div>
-          <div class="col-lg-6"><div class="cs_testimonial cs_style_2 cs_radius_20 cs_white_bg"><div class="cs_testimonial_in"><div class="cs_testimonial_info"><h3 class="cs_font_20 cs_semi_bold">Business Intelligence</h3><p><strong>Power BI · DAX · Data Modeling · KPI Reporting</strong></p><p>Interactive dashboards and KPI visualizations for decision-making.</p></div></div></div></div>
-          <div class="col-lg-6"><div class="cs_testimonial cs_style_2 cs_radius_20 cs_white_bg"><div class="cs_testimonial_in"><div class="cs_testimonial_info"><h3 class="cs_font_20 cs_semi_bold">Excel Analytics</h3><p><strong>Excel · Power Query · Pivot Tables · XLOOKUP</strong></p><p>Automated reporting solutions and business performance analysis.</p></div></div></div></div>
-          <div class="col-lg-6"><div class="cs_testimonial cs_style_2 cs_radius_20 cs_white_bg"><div class="cs_testimonial_in"><div class="cs_testimonial_info"><h3 class="cs_font_20 cs_semi_bold">Data Engineering and ETL</h3><p><strong>Python · SQL · SQLite · ETL</strong></p><p>Build analysis-ready datasets from raw sources.</p></div></div></div></div>
-        </div>
-      </div>
-      <div class="cs_height_70 cs_height_lg_80"></div>
-    </section>
-
-    <section class="cs_tech_carousel_section" aria-label="Technologies">
-      <div class="cs_height_80 cs_height_lg_20"></div>
-      <div class="container">
-        <div class="cs_slider_wrapper" aria-label="Technologies I use">
-          <div class="cs_slider_track">
-            <div class="cs_slider_item text-center"><div class="cs_logo_circle"><img src="assets/img/icon/sql-logo.png" alt="SQL" loading="lazy"></div><p class="m-0 cs_logo_label">SQL</p></div>
-            <div class="cs_slider_item text-center"><div class="cs_logo_circle"><img src="assets/img/icon/excel-logo.png" alt="Excel" loading="lazy"></div><p class="m-0 cs_logo_label">Excel</p></div>
-            <div class="cs_slider_item text-center"><div class="cs_logo_circle"><img src="assets/img/icon/power-bi-logo.png" alt="Power BI" loading="lazy"></div><p class="m-0 cs_logo_label">Power BI</p></div>
-            <div class="cs_slider_item text-center"><div class="cs_logo_circle"><img src="assets/img/icon/python.png" alt="Python" loading="lazy"></div><p class="m-0 cs_logo_label">Python</p></div>
-            <div class="cs_slider_item text-center"><div class="cs_logo_circle"><img src="assets/img/icon/python-pandas.png" alt="Pandas" loading="lazy"></div><p class="m-0 cs_logo_label">Pandas</p></div>
-            <div class="cs_slider_item text-center"><div class="cs_logo_circle"><img src="assets/img/icon/python-numpy.png" alt="NumPy" loading="lazy"></div><p class="m-0 cs_logo_label">NumPy</p></div>
-            <div class="cs_slider_item text-center"><div class="cs_logo_circle"><img src="assets/img/icon/jupyter-notebook.png" alt="Jupyter Notebook" loading="lazy"></div><p class="m-0 cs_logo_label">Jupyter</p></div>
-            <div class="cs_slider_item text-center"><div class="cs_logo_circle"><img src="assets/img/icon/azure-icon.png" alt="Azure" loading="lazy"></div><p class="m-0 cs_logo_label">Azure</p></div>
-            <div class="cs_slider_item text-center" aria-hidden="true"><div class="cs_logo_circle"><img src="assets/img/icon/sql-logo.png" alt="" loading="lazy"></div><p class="m-0 cs_logo_label">SQL</p></div>
-            <div class="cs_slider_item text-center" aria-hidden="true"><div class="cs_logo_circle"><img src="assets/img/icon/excel-logo.png" alt="" loading="lazy"></div><p class="m-0 cs_logo_label">Excel</p></div>
-            <div class="cs_slider_item text-center" aria-hidden="true"><div class="cs_logo_circle"><img src="assets/img/icon/power-bi-logo.png" alt="" loading="lazy"></div><p class="m-0 cs_logo_label">Power BI</p></div>
-            <div class="cs_slider_item text-center" aria-hidden="true"><div class="cs_logo_circle"><img src="assets/img/icon/python.png" alt="" loading="lazy"></div><p class="m-0 cs_logo_label">Python</p></div>
+        <h2 class="da_section_title mb-4">Core Analytics Stack</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="da_stack_card">
+              <h3>SQL &amp; Warehousing</h3>
+              <p>Joins, CTEs, PostgreSQL, SQLite, star-schema modeling, Azure Cosmos DB reporting.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="da_stack_card">
+              <h3>Python &amp; ETL</h3>
+              <p>Pandas, NumPy, OpenPyXL, REST/API ingestion, schema validation, GitHub Actions automation.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="da_stack_card">
+              <h3>BI &amp; Storytelling</h3>
+              <p>Power BI (DAX, Power Query, drill-downs), Excel (PivotTables, slicers), Streamlit, Plotly.</p>
+            </div>
           </div>
         </div>
       </div>
-      <div class="cs_height_80 cs_height_lg_40"></div>
     </section>
   </main>
 
-  <footer class="cs_footer cs_style_1 cs_filled_bg position-relative" data-src="assets/img/bg/footer_bg.svg">
-    <div class="container">
-      <div class="cs_footer_cta">
-        <div class="d-flex justify-content-between align-items-center flex-wrap gap-4">
-          <div>
-            <h2 class="cs_font_69 cs_gradient_text_2 cs_semi_bold mb-2">Looking for a Data Analyst?</h2>
-            <p class="mb-0">Let's connect and talk about data, analytics, and opportunities.</p>
-          </div>
-          <a href="contact.html" class="cs_btn cs_style_1 cs_primary_font"><span>Hire Me</span></a>
-        </div>
-      </div>
-      <p class="text-center mt-4 mb-0 small">© 2026 Palanimuthu T. Built with SQL, Python and Power BI.</p>
+  <footer class="da_footer">
+    <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+      <span>Palanimuthu T · Portfolio</span>
+      <span><a href="mailto:tpalanimuthu2003@gmail.com" style="color:inherit;text-decoration:none;">tpalanimuthu2003@gmail.com</a></span>
     </div>
   </footer>
 
-  <script src="assets/js/plugins/jquery-3.6.0.min.js" defer></script>
-  <script src="assets/js/plugins/wow.min.js" defer></script>
-  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/plugins/jquery-3.6.0.min.js"></script>
+  <script src="assets/js/plugins/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/plugins/wow.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    const brandToggle = document.getElementById('daBrandToggle');
+    const navMenu = document.getElementById('daNavMenu');
+    brandToggle?.addEventListener('click', (e) => {
+      e.preventDefault();
+      navMenu.style.display = navMenu.style.display === 'none' ? 'block' : 'none';
+    });
+
+    const items = document.querySelectorAll('.project-item');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, idx) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => entry.target.classList.add('is-visible'), idx * 70);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    items.forEach((item) => observer.observe(item));
+
+    document.querySelectorAll('.da_filter_btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('.da_filter_btn').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        items.forEach((item) => {
+          const match = filter === 'all' || item.dataset.category === filter;
+          if (match) {
+            item.style.display = '';
+            requestAnimationFrame(() => item.classList.add('is-visible'));
+          } else {
+            item.classList.remove('is-visible');
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
 </body>
 </html>
